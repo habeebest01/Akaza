@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Foodey website</title>
+    <link rel="stylesheet" href="/src/output.css">
+</head>
+<body>
+    <nav class="bg-blue-400 px-4 py-3">
+    <div class="flex justify-between items-center p-4 ">
+        <p class="font-bold text-2xl ">FOODEYO</p>
+ 
+
+    <section class="space-x-8 ">
+        <a href="FOODEY.html" class="font-bold text-2xl text-white hover:text-gray-300">Home page</a>
+        <a href="contact.html" class="font-bold text-2xl text-white hover:text-gray-300">Page</a>
+        <a href="About.html" class="font-bold text-2xl text-white hover:text-gray-300">About</a>
+        <a href="Menu.html" class="font-bold text-2xl text-white hover:text-gray-300">Menu</a>
+    </section>
+    
+        <section>
+            <button class="bg-gray-700 px-4 py-2 text-center font-bold rounded text-gray-300 text-2xl hover:bg-gray-300 hover:text-blue-600">Sign Up</button>
+        </section>
+       </div>
+    </nav>
+
+    <section class="bg-cover bg-norepeat p-4 bg-center" style="background-Image: url('./image/ikhsan-baihaqi-4QXE7YQy7eo-unsplash.jpg');height:400px;">
+       <div class="py-4">
+         <a href="Page.html" class="font-bold hover:bg-gray-100 hover:text-black border px-6 py-3 rounded-full text-white">Hunger</a>
+
+         <section class='p-6 max-w-2xl'>
+          <div>
+            <h1 class='text-5xl font-bold mt-4 text-white'>JUST COME TO <br /> FOODEY & ORDER</h1>
+          </div>
+
+           <div class="mt-4">
+              <p class="text-gray-500 text-sm">Here You Will Find All The Best Quality And Pure Food And Order <br /> Now To Satisfy Your Hunger pangs</p>
+           </div>
+
+           <div class='mt-8 space-x-4'>
+            <a href=""  class='font-bold px-6 py-2 border text-center bg-green-500 text-white rounded-3xl'>Order now</a>
+            <a href="" class='border px-6 py-2 text-gray-300 rounded-3xl'>Explor More</a>
+           </div>
+          </section>
+          </div>
+    </section>
+<!--  -->
+
+    <section class="p-8 bg-gray-100">
+  <h2 class="text-center text-4xl font-bold mb-8">Our Popular Dishes</h2>
+  
+  <div class="overflow-hidden relative">
+    <!-- Slides wrapper -->
+    <div id="carousel" class="flex transition-transform duration-700 ease-in-out">
+      <!-- Slide 1 -->
+      <div class="flex-shrink-0 w-full md:w-1/3 p-4 text-center">
+        <img src="/src/image/Chicken Burger.jpeg" alt="Chicken Burger" class="w-60 h-60 rounded-full mx-auto">
+        <p class="mt-4 font-bold text-2xl">Chicken Burger</p>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="flex-shrink-0 w-full md:w-1/3 p-4 text-center">
+        <img src="/src/image/Beef pasta.jpeg" alt="Beef Pasta" class="w-60 h-60 rounded-full mx-auto">
+        <p class="mt-4 font-bold text-2xl">Beef Pasta</p>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="flex-shrink-0 w-full md:w-1/3 p-4 text-center">
+        <img src="/src/image/Chicken fry.jpeg" alt="Chicken Fry" class="w-60 h-60 rounded-full mx-auto">
+        <p class="mt-4 font-bold text-2xl">Chicken Fry</p>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="flex-shrink-0 w-full md:w-1/3 p-4 text-center">
+        <img src="/src/image/Chicken piza.jpeg" alt="Chicken Pizza" class="w-60 h-60 rounded-full mx-auto">
+        <p class="mt-4 font-bold text-2xl">Chicken Pizza</p>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="flex-shrink-0 w-full md:w-1/3 p-4 text-center">
+        <img src="/src/image/Spicial dessert.jpeg" alt="Special Dessert" class="w-60 h-60 rounded-full mx-auto">
+        <p class="mt-4 font-bold text-2xl">Special Dessert</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const carousel = document.getElementById("carousel");
+  let index = 0;
+
+  function moveCarousel() {
+    // Number of slides (you have 5)
+    const totalSlides = 5;
+    // Show 3 slides at once, so total groups = totalSlides - 2
+    const maxIndex = totalSlides - 3;
+
+    index = (index + 1) % (maxIndex + 1);
+    carousel.style.transform = `translateX(-${index * 100 / 3}%)`;
+  }
+
+  setInterval(moveCarousel, 3000); // Change every 3 seconds
+</script>
+
+</body>
+</html>
